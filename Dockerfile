@@ -9,9 +9,9 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy project files
 COPY . .
 
-# Hugging Face Spaces exposes port 7860
+# Expose cloud ports
+EXPOSE 10000
 EXPOSE 7860
-ENV PORT=7860
 
-# Run Flask backend server
-CMD ["python", "-m", "src.app"]
+# Run Flask backend server dynamically on injected cloud PORT
+CMD ["sh", "-c", "python -m src.app"]
