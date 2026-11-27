@@ -14,6 +14,7 @@ if not exist ".venv\Scripts\python.exe" (
 )
 
 set "PY=.venv\Scripts\python.exe"
+set "PORT=5000"
 
 echo [1/4] Verifying dependencies...
 %PY% -m pip install -r requirements.txt --quiet

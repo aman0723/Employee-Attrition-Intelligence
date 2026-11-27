@@ -4,6 +4,10 @@
 [![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange.svg)](https://scikit-learn.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.0%2B-lightgrey.svg)](https://palletsprojects.com/p/flask/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Fiverr Freelance](https://img.shields.io/badge/Fiverr-Hire_Me_for_ML_&_Python-00b22d?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/amanmudgal874)
+[![Fiverr Orders](https://img.shields.io/badge/⭐_Available_for_Projects-Order_Now-ffaa00?style=for-the-badge)](https://www.fiverr.com/amanmudgal874)
+
+> 💼 **Available for Freelance Projects:** Need custom Machine Learning pipelines, Python automation scripts, web scraping, or interactive dashboards? **[Hire me directly on Fiverr (`@amanmudgal874`)](https://www.fiverr.com/amanmudgal874)** for fast delivery and production-grade code.
 
 > **An End-to-End Predictive Machine Learning & Decision-Support System designed to identify voluntary employee turnover risks, protect high-impact talent, and prevent six-figure replacement costs through prescriptive HR interventions.**
 
@@ -190,6 +194,19 @@ You can feature this project on your resume under **Projects** using these impac
 
 * **Responsible AI:** Direct demographic attributes (`Age`, `Gender`, `MaritalStatus`) were intentionally excluded from the model feature vector to mitigate algorithmic bias and uphold EEOC compliance standards.
 * **Decision Support, Not Automated Decisions:** This tool serves as an early-warning signal for human HR managers to initiate empathetic career conversations, not an automated employment termination or performance review mechanism.
+
+---
+
+## 💼 Freelance & Contract Services
+
+I build production-grade Machine Learning pipelines, automated data workflows, web scraping bots, and interactive analytics dashboards for businesses and researchers worldwide.
+
+* 🤖 **Machine Learning & Predictive Modeling:** End-to-end classification, regression, and risk scoring pipelines.
+* ⚡ **Python Automation & Scripting:** Task runners, PDF/Excel processing, and automated reporting.
+* 🌐 **Web Scraping & Data Extraction:** Automated crawlers with BeautifulSoup and Selenium.
+* 📊 **Interactive Dashboards:** Streamlit and Flask decision-support web applications.
+
+👉 **Ready to collaborate? [Order or Message me on Fiverr (`@amanmudgal874`)](https://www.fiverr.com/amanmudgal874)**
 
 ---
 

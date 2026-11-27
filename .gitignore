@@ -33,6 +33,16 @@ desktop.ini
 *.log
 instance/
 data/processed/
+.edge_temp/
+user_notes_images/
+*.pdf
+*.html
+!frontend/*.html
+create_case_study.py
+generate_*.js
+update_db.js
+hotel-resort-and-management/
+GATE_DA_PYQs/
 
 # Keep pre-trained lightweight champion ML pipeline (28 KB)
 !models/attrition_model.joblib
